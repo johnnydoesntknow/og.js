@@ -1,0 +1,15 @@
+{
+  "name": "OPN OG Badge",
+  "description": "Exclusive OG Badge for early OPN Chain supporters",
+  "image": "ipfs://QmYourImageHashHere",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "OG Badge"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "OPN"
+    }
+  ]
+}
